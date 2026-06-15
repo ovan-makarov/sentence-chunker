@@ -1,0 +1,7 @@
+[project]
+name = 'sentence-chunker'
+version = '0.1.0'
+description = 'Sentence-aware text chunking for long notes and transcripts.'
+authors = [{ name = 'ovan-makarov' }]
+requires-python = '>=3.10'
+readme = 'README.md'
